@@ -1,0 +1,7 @@
+Welcome to the 7376222al198 wiki!
+Installing node js
+Using node-v,npm -v command
+![Screenshot (175)](https://github.com/SELVAMATHAN07/7376222al198/assets/123825018/1c580d80-caff-437d-b057-940f59dfa4a3)
+![Screenshot (176)](https://github.com/SELVAMATHAN07/7376222al198/assets/123825018/c21379f6-e91a-4a30-a7b5-737c2318eedd)
+
+
