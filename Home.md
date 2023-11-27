@@ -4,6 +4,7 @@
 
 
 
+
 Welcome to the 7376222al198 wiki!
 Installing node js.
 Using node-v,npm -v command.
@@ -13,5 +14,6 @@ writing a webpage program
 ![Screenshot (178)](https://github.com/SELVAMATHAN07/7376222al198/assets/123825018/43f3ff3c-7211-4b7e-87bb-6446ef1eee66)
 ![Screenshot (180)](https://github.com/SELVAMATHAN07/7376222al198/assets/123825018/05b99957-2976-4208-a3e7-56dbdabd7307)
 ![Screenshot (182)](https://github.com/SELVAMATHAN07/7376222al198/assets/123825018/400d4375-dda4-4687-be1f-acb1ec6c6d7f)
+![Screenshot (183)](https://github.com/SELVAMATHAN07/7376222al198/assets/123825018/45162b5e-b7a2-44d8-921d-cc621205e201)
 
 
