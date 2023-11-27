@@ -14,6 +14,7 @@ writing a webpage program
 ![Screenshot (194)](https://github.com/SELVAMATHAN07/7376222al198/assets/123825018/d18fd1b3-2e50-429e-9bc2-ed866a4e2d4c)
 ![Screenshot (196)](https://github.com/SELVAMATHAN07/7376222al198/assets/123825018/36416ee1-ce08-44e0-aae9-5a9977808515)
 ![Screenshot (199)](https://github.com/SELVAMATHAN07/7376222al198/assets/123825018/e83808e8-bea2-43d7-8497-3b4e9f547556)
-![Screenshot (199)](https://github.com/SELVAMATHAN07/7376222al198/assets/123825018/cc2fcc90-f5cc-4a1e-a381-064033fb4124)
+![Screenshot (198)](https://github.com/SELVAMATHAN07/7376222al198/assets/123825018/1286730f-07bc-4c44-87db-9af706ba7d87)
+
 
 
